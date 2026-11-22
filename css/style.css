@@ -889,3 +889,54 @@ img {
   background: #ffffff;
   color: #64748b;
 }
+
+.field-error,
+.form-feedback {
+  margin: 0;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.field-error {
+  min-height: 1.4rem;
+}
+
+[aria-invalid="true"] {
+  border-color: #b91c1c;
+  box-shadow: 0 0 0 3px rgb(185 28 28 / 15%);
+}
+
+.form-feedback.success {
+  color: #166534;
+}
+
+.field input[type="checkbox"] {
+  display: inline;
+  width: auto;
+  padding: 0;
+  margin-right: 8px;
+}
+
+#form-feedback,
+#status-form {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+#form-kontak button {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+#form-kontak .field:has(#setuju) {
+  margin-bottom: 0;
+}
+
+#setuju-error:empty {
+  display: none;
+}
+
+#form-kontak {
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}

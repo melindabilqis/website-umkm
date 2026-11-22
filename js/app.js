@@ -146,4 +146,4 @@ removeButton.addEventListener("click", () => {
   produkStatus.textContent = "Satu kartu disembunyikan dari tampilan sementara.";
 });
 
-card.append(removeButton);
+renderProduk();
