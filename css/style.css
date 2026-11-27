@@ -86,7 +86,7 @@ figcaption {
   text-transform: uppercase;
 }
 .price {
-  color: var(--color-button);
+  color: var(--color-);
   font-weight: 800;
 }
 
@@ -712,99 +712,48 @@ img {
   outline-offset: 3px;
 }
 
-/* Mobile atau layar kecil: 42rem */
-@media (min-width: 42rem) {
-
-  .nav ul {
-    flex-direction: row;
-    flex-wrap: wrap;
-  }
-
-  .gallery-grid,
-  .gallery-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .kategori-container {
-    flex-direction: row;
-    flex-wrap: wrap;
-  }
-
-  .kategori-item {
-    flex: 1 1 15rem;
-  }
-}
-
-/* Tablet atau layar menengah: 48rem */
-@media (min-width: 48rem) {
-
-  .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .hero1 {
-    grid-template-columns: minmax(0, 1fr) 200px;
-  }
-}
-
-/* Laptop atau layar lebar: 60rem */
-@media (min-width: 60rem) {
-  .nav {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-  }
-
-  .nav ul {
-    width: auto;
-  }
-
-  .product-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .gallery-grid,
-  .gallery-list {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-
-/* Sembunyikan logo dan gambar hero di layar HP */
-@media (max-width: 48rem) {
-  .hero1 .hero-logo,
-  .hero1 .hero-logo img,
-  .hero .hero-image,
-  .hero > img {
-    display: none;
-
-  }
-  .hero > .team-image {
-    display: grid;
-    
-  }
-
-  .hero1 {
-    grid-template-columns: minmax(0, 1fr);
-    padding: 24px 20px;
-  }
-
-  .hero h1 {
-    max-width: 100%;
-    font-size: clamp(2rem, 8vw, 2.5rem);
-    overflow-wrap: normal;
-    word-break: normal;
-  }
-
-  .hero p {
-    max-width: 100%;
-  }
-}
-
 .js-product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-  gap: var(--space-4);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.js-product-grid .product-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  background-color: #f5f3df;
+  box-sizing: border-box;
+}
+
+.js-product-grid .product-card h3 {
+  min-height: 48px;
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.js-product-grid .produk-description {
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.js-product-grid .price {
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.js-product-grid .stock-badge {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.js-product-grid .ghost-button {
+  width: 100%;
+  margin-top: 0;
 }
 
 .js-product-card {
@@ -939,4 +888,122 @@ img {
 #form-kontak {
   padding-bottom: 12px;
   margin-bottom: 16px;
+}
+
+.produk-unggulan {
+  display: inline-block;
+  margin: 8px 0 20px;
+  padding: 10px 16px;
+  background-color: #fff1cf;
+  color: #754515;
+  border-left: 4px solid #edac3a;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+/* Laptop atau layar lebar: 60rem */
+@media (min-width: 60rem) {
+  .nav {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav ul {
+    width: auto;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gallery-grid,
+  .gallery-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+    .js-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Tablet atau layar menengah: 48rem */
+@media (min-width: 48rem) and (max-width: 59.999rem) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero1 {
+    grid-template-columns: minmax(0, 1fr) 200px;
+  }
+      .js-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile atau layar kecil: 42rem */
+@media (min-width: 42rem) {
+
+  .nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .gallery-grid,
+  .gallery-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kategori-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .kategori-item {
+    flex: 1 1 15rem;
+  }
+}
+
+/* Sembunyikan logo dan gambar hero di layar HP */
+@media (max-width: 48rem) {
+  .hero1 .hero-logo,
+  .hero1 .hero-logo img,
+  .hero .hero-image,
+  .hero > img {
+    display: none;
+
+  }
+  .hero > .team-image {
+    display: grid;
+    
+  }
+
+  .hero1 {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 24px 20px;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+    font-size: clamp(2rem, 8vw, 2.5rem);
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .hero p {
+    max-width: 100%;
+  }
+
+    .js-product-grid {
+    grid-template-columns: 1fr;
+  }
 }

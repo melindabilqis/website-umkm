@@ -1,0 +1,92 @@
+[
+  {
+    "id": "bakso-telur",
+    "name": "Bakso Telur",
+    "category": "Bakso",
+    "price": 15000,
+    "stock": 30,
+    "featured": false,
+    "image": "assets/images/bakso telur.jpg",
+    "description": "Bakso halus dengan isian telur utuh, cocok untuk makanan keluarga."
+  },
+  {
+    "id": "bakso-urat",
+    "name": "Bakso Urat",
+    "category": "Bakso",
+    "price": 19000,
+    "stock": 100,
+    "featured": true,
+    "image": "assets/images/bakso solo.jpg",
+    "description": "Bakso daging sapi dengan urat, cocok untuk hidangan spesial."
+  },
+  {
+    "id": "bakso-keju",
+    "name": "Bakso Keju",
+    "category": "Bakso",
+    "price": 16000,
+    "stock": 0,
+    "featured": false,
+    "image": "assets/images/bakso keju.jpg",
+    "description": "Bakso halus dengan isian keju, cocok untuk membuat hari anda menyenangkan."
+  },
+  {
+    "id": "m-a-biasa",
+    "name": "Mie Ayam Biasa",
+    "category": "Mie Ayam",
+    "price": 12000,
+    "stock": 100,
+    "featured": false,
+    "image": "assets/images/Mie ayam biasa.jpg",
+    "description": "Mie ayam dengan kuah kaldu, cocok untuk menemani liburan anda."
+  },
+  {
+    "id": "m-a-ceker",
+    "name": "Mie Ayam Ceker",
+    "category": "Mie Ayam",
+    "price": 15000,
+    "stock": 50,
+    "featured": false,
+    "image": "assets/images/mie ceker.jpg",
+    "description": "Mie ayam dengan tambahkan ceker, cocok untuk hidangan spesial."
+  },
+  {
+    "id": "m-a-bakso",
+    "name": "Mie Ayam Bakso",
+    "category": "Mie Ayam",
+    "price": 15000,
+    "stock": 20,
+    "featured": false,
+    "image": "assets/images/Mie ayam.jpg",
+    "description": "Mie ayam dengan bakso, cocok untuk makanan keluarga."
+  },
+  {
+    "id": "m-a-bakso-ceker",
+    "name": "Mie Ayam Bakso Ceker",
+    "category": "Mie Ayam",
+    "price": 17000,
+    "stock": 100,
+    "featured": false,
+    "image": "assets/images/bakso ceker.jpg",
+    "description": "Mie ayam dengan bakso dan ceker, cocok untuk hidangan spesial."
+  },
+  {
+    "id": "soto-tauto",
+    "name": "Soto Tauto",
+    "category": "Soto",
+    "price": 12000,
+    "stock": 40,
+    "featured": false,
+    "image": "assets/images/soto tauto.jpg",
+    "description": "Soto dengan kuah tauto, cocok untuk makanan keluarga."
+  },
+  {
+    "id": "soto-semarang",
+    "name": "Soto Semarang",
+    "category": "Soto",
+    "price": 12000,
+    "stock": 9,
+    "featured": false,
+    "image": "assets/images/soto.jpg",
+    "description": "Soto dengan kuah bening, cocok untuk temani makan siangmu."
+  }
+]

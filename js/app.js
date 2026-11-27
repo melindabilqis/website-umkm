@@ -39,7 +39,7 @@ console.log(statusStok(12));
 
 function buatKartuProduk(produk) {
   const status = statusStok(produk.stok);
-
+  
   return `
     <article class="js-product-card">
       <h3>${produk.nama}</h3>
@@ -50,6 +50,32 @@ function buatKartuProduk(produk) {
   `;
 }
 
+function renderRingkasan() {
+  
+  if (!grid || !ringkasan || !unggulan) {
+    console.warn("Target render produk belum lengkap.");
+    return;
+  }
+  const produkTersedia = produkUmkm.filter((produk) => produk.stok > 0);
+  const produkUnggulan = produkUmkm.find((produk) => produk.unggulan === true);
+  const markupProduk = produkTersedia.map(buatKartuProduk).join("");
+  produkUmkm.forEach((produk) => {
+  console.log("Debug produk:", produk.nama, "stok:", produk.stok);
+  });
+
+  grid.innerHTML = markupProduk;
+  ringkasan.textContent = `${produkTersedia.length} produk tersedia: ${produkTersedia.map((produk) => produk.nama).join(", ")}`;
+
+  unggulan.textContent = produkUnggulan
+    ? `Produk unggulan hari ini: ${produkUnggulan.nama}`
+    : "Belum ada produk unggulan.";
+  
+  console.table(produkUmkm);
+}
+
+const grid = document.querySelector("#produk-dinamis");
+const ringkasan = document.querySelector("#produk-ringkasan");
+const unggulan = document.querySelector("#produk-unggulan");
 const produkGrid = document.querySelector("#produk-grid");
 const produkStatus = document.querySelector("#produk-status");
 const tombolFilter = document.querySelectorAll("[data-filter]");
@@ -78,7 +104,6 @@ function renderProduk(kategoriAktif = "Semua") {
 
   produkStatus.textContent = `${produkTampil.length} produk ditampilkan.`;
 }
-renderProduk();
 
 function buatElemenProduk(produk) {
   const card = document.createElement("article");
@@ -146,4 +171,5 @@ removeButton.addEventListener("click", () => {
   produkStatus.textContent = "Satu kartu disembunyikan dari tampilan sementara.";
 });
 
+renderRingkasan();
 renderProduk();
